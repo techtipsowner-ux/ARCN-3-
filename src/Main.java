@@ -7,7 +7,7 @@ void main() {
     roster.add(new Warrior("Aragorn", 100));
     roster.add(new Mage("Gandalf", 70, 30));
     roster.add(new Archer("Legolas", 80, 40));
-
+    System.out.println(System.getProperty("user.dir"));
 
     for (Combatant c : roster) {
         System.out.println(c.attack());
@@ -15,4 +15,6 @@ void main() {
     }
 
 
+
 }
+

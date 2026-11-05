@@ -16,18 +16,22 @@ public abstract class Combatant {
     public String getname() {
         return name;
     }
+    public int getHp() {
+        return hp;
+    }
+
     // the promise — no body
     // shared concrete methods: takeDamage(int), getName(), toString()
     public interface Special {
         String useSpecialMove();
         // any signer must provide this
     }
-    public static void partyattack() {
-
-        for (Combatant c : party) {
-            System.out.println(c.attack());
-        }
-    }
+//    public static void partyattack() {
+//
+//        for (Combatant c : roster) {
+//            System.out.println(c.attack());
+//        }
+//    }
 
 
 

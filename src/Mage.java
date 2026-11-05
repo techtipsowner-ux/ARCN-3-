@@ -16,6 +16,10 @@ public class Mage extends Combatant implements Special {
         return getname() +
                 " FIREBALL!";
     }
+    public String toCsv() {
+        return "Mage," + getname() + "," + getHp();
+    }
+
 
 
 }

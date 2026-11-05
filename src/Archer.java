@@ -16,6 +16,11 @@ public class Archer extends Combatant implements Special {
         return getname() +
                 " Shoots a deadly arrow!";
     }
+    public String toCsv() {
+        return "Archer," + getname() + "," + getHp();
+
+
+    }
 
 }
 

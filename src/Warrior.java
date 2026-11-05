@@ -14,6 +14,9 @@ public class Warrior extends Combatant implements Special {
     public String useSpecialMove() {
         return getname() + " swings a bit better!";
     }
+    public String toCsv() {
+        return "Warrior," + getname() + "," + getHp();
+    }
 
 
 }
