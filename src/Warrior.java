@@ -1,7 +1,7 @@
 public class Warrior extends Combatant implements Special {
 
-    public Warrior(String name, int hp) {
-        super(name, hp); // hand shared fields UP to the parent
+    public Warrior(String name, int hp, int armor) {
+        super(name, hp, armor); // hand shared fields UP to the parent
 
     }
 
@@ -15,8 +15,9 @@ public class Warrior extends Combatant implements Special {
         return getname() + " swings a bit better!";
     }
     public String toCsv() {
-        return "Warrior," + getname() + "," + getHp();
+        return "Warrior," + getname() + "," + getHp() + "," + getArmor();
     }
+
 
 
 }

@@ -1,8 +1,8 @@
 public class Mage extends Combatant implements Special {
     private int mana;
 
-    public Mage(String name, int hp, int mana) {
-        super(name, hp); // hand shared fields UP to the parent
+    public Mage(String name, int hp, int mana, int armor) {
+        super(name, hp, armor); // hand shared fields UP to the parent
         this.mana = mana;
     }
 
@@ -17,7 +17,7 @@ public class Mage extends Combatant implements Special {
                 " FIREBALL!";
     }
     public String toCsv() {
-        return "Mage," + getname() + "," + getHp();
+        return "Mage," + getname() + "," + getHp() + ", " + getArmor();
     }
 
 

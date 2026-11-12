@@ -1,9 +1,9 @@
 public class Archer extends Combatant implements Special {
     private int arrows;
 
-    public Archer(String name, int hp, int arrows) {
-        super(name, hp); // hand shared fields UP to the parent
-
+    public Archer(String name, int hp, int arrows, int armor) {
+        super(name, hp, armor); // hand shared fields UP to the parent
+        this.arrows = arrows;
     }
 
     @Override
@@ -17,7 +17,7 @@ public class Archer extends Combatant implements Special {
                 " Shoots a deadly arrow!";
     }
     public String toCsv() {
-        return "Archer," + getname() + "," + getHp();
+        return "Archer," + getname() + "," + getHp() + ", " + getArmor();
 
 
     }

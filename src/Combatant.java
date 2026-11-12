@@ -1,11 +1,13 @@
 public abstract class Combatant {
     protected int hp; // children can touch this
     private String name;
+    private int armor;
     public abstract String attack();
 
-    public Combatant(String name, int hp) {
+    public Combatant(String name, int hp, int armor) {
         this.hp = hp;
         this.name = name;
+        this.armor = armor;
     }
 
     public int takeDamage(int damage) {
@@ -18,6 +20,10 @@ public abstract class Combatant {
     }
     public int getHp() {
         return hp;
+    }
+
+    public int getArmor() {
+        return armor;
     }
 
     // the promise — no body
