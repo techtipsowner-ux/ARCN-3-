@@ -1,7 +1,12 @@
-FileWriter writer = new FileWriter("save.txt");//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// FileWriter writer = new FileWriter("save.txt");//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-
+    FileWriter writer = null;
+    try {
+        writer = new FileWriter("save.txt");
+    } catch (IOException e) {
+        throw new RuntimeException(e);
+    }
     //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
     // to see how IntelliJ IDEA suggests fixing it.
     ArrayList<Combatant> roster = new ArrayList<>();
@@ -12,11 +17,18 @@ void main() {
 
     for (Combatant c : roster) {
         System.out.println(c.attack());
-        writer.write(c.toCsv() + "\n");
+        try {
+            writer.write(c.toCsv() + "\n");
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
         // each runs ITS OWN attack
     }
-    writer.close();
-
+    try {
+        writer.close();
+    } catch (IOException e) {
+        throw new RuntimeException(e);
+    }
 
 
 }

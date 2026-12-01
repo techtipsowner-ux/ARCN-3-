@@ -3,6 +3,7 @@ public abstract class Combatant {
     private String name;
     private int armor;
     public abstract String attack();
+    public abstract String toCsv();
 
     public Combatant(String name, int hp, int armor) {
         this.hp = hp;

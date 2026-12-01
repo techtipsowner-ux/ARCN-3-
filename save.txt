@@ -1,0 +1,3 @@
+Warrior,Aragorn,100,10
+Mage,Gandalf,70, 10
+Archer,Legolas,80, 10
